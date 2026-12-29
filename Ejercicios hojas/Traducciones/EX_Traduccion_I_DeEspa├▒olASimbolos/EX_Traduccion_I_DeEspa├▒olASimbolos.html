@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="../../../asset/favi.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica de Lógica</title>
+    <link rel="stylesheet" href="EX_Traduccion_I_DeEspañolASimbolos.css">
+  <link rel="stylesheet" href="../../../assets/guia.css">
+  <script src="../../../assets/guia.js"></script>
+</head>
+<body>
+    <h1>Traducción I de Español a Lenguaje Simbólico</h1>
+
+    <div id="centro"><p>I.	Simboliza las siguientes proposiciones tomando como elementos los que se encuentran en el panel de respuestas (arrástralos, o toca un símbolo y después la casilla; puedes usar cada uno de ellos cuantas veces sea necesario):</p></div>
+
+    <div class="g-cols">
+<div class="g-main">
+    <div id="proposiciones">
+        <div class="proposicion">
+            <p><strong>a. Ana escribió el libro y éste es una novela</strong> </p>
+            <div class="dropzone" data-correct=""></div>
+        </div>
+
+        <div class="proposicion">
+            <p><strong>b. El libro es una novela, sin embargo, fue Ana quien lo escribió:</strong> </p>
+            <div class="dropzone" data-correct=""></div>
+        </div>
+
+        <div class="proposicion">
+            <p><strong>c. Una de dos: o el libro no es una novela, o no fue Ana quien lo escribió</strong> </p>
+            <div class="dropzone" data-correct=""></div>
+        </div>
+
+        <div class="proposicion">
+            <p><strong>d. Si Ana escribió el libro, entonces es una novela</strong> </p>
+            <div class="dropzone" data-correct=""></div>
+        </div>
+
+        <div class="proposicion">
+            <p><strong>e. Juan leyó el libro, a menos que éste sea una novela</strong> </p>
+            <div class="dropzone" data-correct=""></div>
+        </div>
+    </div>
+    </div>
+<div class="g-side">
+<div class="g-legend"><h2>Respuestas</h2>
+<p><b>p</b> (por: ‘Ana escribió el libro’)</p>
+<p><b>¬</b> (Negación)</p>
+<p><b>q</b> (por: ‘El libro es una novela’)</p>
+<p><b>ꓥ</b> (Conjunción)</p>
+<p><b>r</b> (por: ‘Juan leyó el libro’)</p>
+<p><b>V</b> (Disyunción incluyente)</p>
+<p><b>≠</b> (Disyunción excluyente)</p>
+<p><b>→</b> (Condicional)</p>
+<p><b>↔</b> (Bicondicional)</p>
+</div>
+<div id="respuestas" class="g-sticky g-symbols"><div class="draggable">p</div><div class="draggable">q</div><div class="draggable">r</div><div class="draggable">¬</div><div class="draggable">ꓥ</div><div class="draggable">V</div><div class="draggable">≠</div><div class="draggable">→</div><div class="draggable">↔</div><div class="draggable">(</div><div class="draggable">)</div><div class="draggable">[</div><div class="draggable">]</div></div>
+</div>
+</div>
+
+    <button id="g-verificar">Verificar</button>
+    <p id="resultado"></p>
+
+    <script src="EX_Traduccion_I_DeEspañolASimbolos.js"></script>
+</body>
+</html>

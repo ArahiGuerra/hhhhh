@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="../../asset/favi.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica de Lógica</title>
+    <link rel="stylesheet" href="Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación2.css">
+  <link rel="stylesheet" href="../../assets/guia.css">
+  <script src="../../assets/guia.js"></script>
+</head>
+<body>
+<header class="main-header">
+    <div class="container-header">
+      <div class="hola">Guía Práctica de Lógica</div>
+      <nav class="nav-header">
+        <a href="../../index.html">Inicio</a>
+        
+      </nav>
+    </div>
+  </header>
+    <div class="container">
+        <h1>Jerarquía de operadores y de signos de agrupación.</h1>
+        <p>Tomando en cuenta la jerarquía convencional de los operadores y de los signos de agrupación, arrastra cada simbolización junto a la proposición que le corresponde (o tócala y después toca la casilla), suponiendo que las proposiciones simples están representadas por las siguientes letras:</p>
+        <p>p= ‘Ana está enferma’<br>
+            q= ‘Ana tiene clase de guitarra’<br>
+            r= ‘Ana está en su casa’<br>
+            s= ‘Lo que dijo Juan es verdad’<br>
+            </p>
+
+<div class="g-cols">
+<div class="g-main">
+    
+        <div class="question-container">
+            <div class="question" id="q1">
+                <div class="drop-zone" data-correct="s ↔ ¬p v ¬(r ꓥ q)"></div><span>1. Lo que dijo Juan es verdad si y solo si, o bien, Ana no está enferma, o bien, es falso que esté en su casa y tenga clase de guitarra.</span>
+            </div>
+            <div class="question" id="q2">
+                <div class="drop-zone" data-correct="s ↔ ¬[p v ¬(r ꓥ q) ]"></div><span>2. Lo que me dijo Juan es verdad si y solo si es falso que o Ana está enferma o no es cierto que está en su casa y tiene clase de guitarra.</span>
+            </div>
+            <div class="question" id="q3">
+                <div class="drop-zone" data-correct="s ↔ ¬p v ¬r ꓥ q"></div><span>3. Lo que me dijo Juan es verdad si y solo si o Ana no está enferma, o bien,  no está en su casa y tiene clase de guitarra.</span>
+            </div>
+            <div class="question" id="q4">
+                <div class="drop-zone" data-correct="s → [¬ (r ↔ p v q) ꓥ ¬r  → p]"></div><span>4. Si lo que dijo Juan es verdad, entonces, si, por un lado, es falso que Ana está en su casa si y solo si está enferma o tiene clase de guitarra y, por otro lado, Ana no está en su casa, entonces Ana está enferma.</span>
+            </div>
+            <div class="question" id="q5">
+                <div class="drop-zone" data-correct="[s → ¬ (r ↔ p v q) ꓥ ¬r]  → p"></div><span>5. Si lo que dijo Juan es verdad, entonces es falso que Ana está en su casa si y solo si está enferma o tiene clase de guitarra. Por otro lado, lo cierto es que Ana no está en su casa, entonces, está enferma.</span>
+            </div>
+        </div>
+    </div>
+<div class="g-side">
+
+        <div class="options g-sticky">
+            <p>Simbolizaciones:</p>
+            <div class="option">{s → [¬ (r ↔ p v q) ꓥ ¬r]}  → p</div>
+            <div class="option">s → [¬ (r ↔ p v q) ꓥ ¬r  → p]</div>
+            <div class="option">s ↔ ¬p v ¬r ꓥ q</div>
+            <div class="option">s ↔ ¬p v ¬(r ꓥ q)</div>
+            <div class="option">[s → ¬ (r ↔ p v q) ꓥ ¬r]  → p</div>
+            <div class="option">s ↔ [¬p v ¬r ꓥ q ]</div>
+            <div class="option">s ↔ ¬[p v ¬(r ꓥ q) ]</div>
+            
+        </div>
+    
+</div>
+</div>
+
+
+
+  
+
+
+    <button id="g-verificar">Verificar respuestas</button>
+<p id="resultado"></p>
+<script src="Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación2.js"></script>
+</div>
+<div class="g-pager">
+  <a href="../Pagina 24/Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación1.html">Ejercicio anterior</a>
+  <a href="../../Paginas/12JerarquiaOperacionesSignosAgrupacion/JerarquiaOperacionesSA.html">Volver a la explicación</a>
+  <a href="../Pagina 25/Ejercicios_p25_Condicional2.html">Ejercicio siguiente</a>
+</div>
+<footer class="footer">
+      <img src="../../asset/c.png" class="icn">
+    <p class="mb-0 small">El Colegio de México © 2026 / <a href="https://transparencia.colmex.mx/proteccion-de-datos-personales/">Aviso de privacidad</a><br>D.R. INDAUTOR Registro 03-2025-112010215500-01<br>Contacto: guialogica@colmex.mx</p>
+</footer>
+</body>
+</html>

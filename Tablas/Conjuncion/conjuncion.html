@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="../../asset/favi.png">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía Práctica de Lógica</title>
+  <link rel="stylesheet" href="conjuncion.css">
+  <link rel="stylesheet" href="../../assets/guia.css">
+  <script src="../../assets/guia.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="container-header">
+      <div class="hola">Guía Práctica de Lógica</div>
+      <nav class="nav-header">
+        <a href="../../index.html">Inicio</a>
+        
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+    <h1>Tabla de Verdad de la Conjunción <br>(P ∧ Q)</h1>
+    <p>Arrastra la respuesta correcta (o tócala y después toca la casilla) a la columna de la conjunción (P ∧ Q)</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>P</th>
+          <th>Q</th>
+          <th>P ∧ Q</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>V</td>
+          <td>V</td>
+          <td class="dropzone"></td>
+        </tr>
+        <tr>
+          <td>V</td>
+          <td>F</td>
+          <td class="dropzone"></td>
+        </tr>
+        <tr>
+          <td>F</td>
+          <td>V</td>
+          <td class="dropzone"></td>
+        </tr>
+        <tr>
+          <td>F</td>
+          <td>F</td>
+          <td class="dropzone"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="options">
+      <div id="true" class="option-btn">V</div>
+      <div id="false" class="option-btn">F</div>
+    </div>
+
+    <br>
+    <button id="check" onclick="checkAnswers()">Verificar Respuestas</button>
+
+    <p id="message"></p>
+  </div>
+
+  
+  
+
+
+  <script src="conjuncion.js"></script>
+  <div class="g-pager">
+  <a href="../../Paginas/07Conjuncion/Conjuncion.html">Volver a la explicación</a>
+  <a href="../../Ejercicios hojas/Página 20/Ejercicios_p20_fotocopias_Conjunción/Ejercicios_p20_fotocopias_Conjunción.html">Ejercicio siguiente</a>
+</div>
+<footer class="footer">
+      <img src="../../asset/c.png" class="icn">
+    <p class="mb-0 small">El Colegio de México © 2026 / <a href="https://transparencia.colmex.mx/proteccion-de-datos-personales/">Aviso de privacidad</a><br>D.R. INDAUTOR Registro 03-2025-112010215500-01<br>Contacto: guialogica@colmex.mx</p>
+</footer>
+
+</body>
+</html>

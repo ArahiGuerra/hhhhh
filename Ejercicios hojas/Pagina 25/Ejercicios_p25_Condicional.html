@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="../../asset/favi.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica de Lógica</title>
+    <link rel="stylesheet" href="Ejercicios_p25_Condicional.css">
+  <link rel="stylesheet" href="../../assets/guia.css">
+  <script src="../../assets/guia.js"></script>
+</head>
+<body>
+    <header class="main-header">
+    <div class="container-header">
+      <div class="hola">Guía Práctica de Lógica</div>
+      <nav class="nav-header">
+        <a href="../../index.html">Inicio</a>
+        
+      </nav>
+    </div>
+  </header>
+    <h1>El condicional o implicación material</h1>
+    
+
+    <section id="parte1">
+        <h3>Considerando que:	 <i>p=Juan estudió</i> y  <i>q= Juan aprobó el examen</i></h3>
+        <p>a) Marca las casillas de los enunciados que podrían simbolizarse: p → q  </p>
+        <form id="form-parte1">
+
+            <label><input type="checkbox" value="1"> En caso de que Juan haya estudiado, aprobó el examen. </label><br>
+            <label><input type="checkbox" value="2"> Juan aprobó el examen, siempre y cuando haya estudiado.</label><br>
+            <label><input type="checkbox" value="3"> Suponiendo que Juan haya estudiado, aprobó el examen.</label><br>
+            <label><input type="checkbox" value="4"> No es verdad que si Juan estudió, entonces aprobó el examen.</label><br>
+            <label><input type="checkbox" value="5"> Si Juan estudió, entonces aprobó el examen.</label><br>
+            <label><input type="checkbox" value="6"> Juan estudió y aprobó el examen.</label><br>
+            <label><input type="checkbox" value="7"> Suponiendo que Juan estudió, entonces no es cierto que aprobó el examen.</label><br>
+            <label><input type="checkbox" value="8"> Suponiendo que Juan aprobó el examen, entonces estudió.</label><br>
+            <label><input type="checkbox" value="9"> Si es verdad que Juan estudió, aprobó el examen.</label><br>
+            <label><input type="checkbox" value="10"> Juan estudió, entonces aprobó el examen.</label><br>
+            <label><input type="checkbox" value="11"> En el supuesto de que Juan haya estudiado, entonces aprobó el examen.</label><br>
+
+            
+        </form>
+        <button onclick="verificarParte1()">Verificar respuestas</button>
+        <p id="resultado-parte1"></p>
+    </section>
+
+    <section id="parte2">
+        <h3>Suponiendo que en la realidad Juan estudió y Juan aprobó el examen y que <i>p=Juan estudió</i> y  <i>q= Juan aprobó el examen</i>, ¿cuáles serían los valores veritativos de las siguientes proposiciones compuestas?</h3>
+        <p>a) Selecciona VERDADERO o FALSO.  </p>
+        <form id="form-parte2">
+            <label>
+                ¬ (p → ¬q)
+                <select id="valor-p">
+                    <option value="x">Seleccionar respuesta</option>
+                    <option value="verdadero">VERDADERO</option>
+                    <option value="falso">FALSO</option>
+                </select>
+            </label><br>
+            <label>
+                ¬p → ¬q
+                <select id="valor-p">
+                    <option value="x">Seleccionar respuesta</option>
+                    <option value="verdadero">VERDADERO</option>
+                    <option value="falso">FALSO</option>
+                </select>
+            </label><br>
+            <label>
+                p →q
+                <select id="valor-p">
+                    <option value="x">Seleccionar respuesta</option>
+                    <option value="verdadero">VERDADERO</option>
+                    <option value="falso">FALSO</option>
+                </select>
+            </label><br>
+            <label>
+                ¬p → q
+                <select id="valor-p">
+                    <option value="x">Seleccionar respuesta</option>
+                    <option value="verdadero">VERDADERO</option>
+                    <option value="falso">FALSO</option>
+                </select>
+            </label><br>
+            <label>
+                p → ¬q
+                <select id="valor-not-p">
+                    <option value="x">Seleccionar respuesta</option>
+                    <option value="verdadero">VERDADERO</option>
+                    <option value="falso">FALSO</option>
+                </select>
+            </label>
+        </form>
+        <button onclick="verificarParte2()">Verificar respuestas</button>
+        <p id="resultado-parte2"></p>
+    </section>
+    
+  
+  
+
+    <script src="Ejercicios_p25_Condicional.js"></script>
+    <div class="g-pager">
+  <a href="../../Tablas/Condicional/condicional.html">Ejercicio anterior</a>
+  <a href="../../Paginas/10Condicional/Condicional.html">Volver a la explicación</a>
+</div>
+<footer class="footer">
+      <img src="../../asset/c.png" class="icn">
+    <p class="mb-0 small">El Colegio de México © 2026 / <a href="https://transparencia.colmex.mx/proteccion-de-datos-personales/">Aviso de privacidad</a><br>D.R. INDAUTOR Registro 03-2025-112010215500-01<br>Contacto: guialogica@colmex.mx</p>
+</footer>
+</body>
+</html>

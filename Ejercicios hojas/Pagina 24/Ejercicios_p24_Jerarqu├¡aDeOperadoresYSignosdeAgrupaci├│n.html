@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="../../asset/favi.png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica de Lógica</title>
+    <link rel="stylesheet" href="Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación.css">
+  <link rel="stylesheet" href="../../assets/guia.css">
+  <script src="../../assets/guia.js"></script>
+</head>
+<body>
+ <header class="main-header">
+    <div class="container-header">
+      <div class="hola">Guía Práctica de Lógica</div>
+      <nav class="nav-header">
+        <a href="../../index.html">Inicio</a>
+        
+      </nav>
+    </div>
+ </header>
+    <div class="container">
+        <h1>Jerarquía de operadores y de signos de agrupación.</h1>
+        <p>Tomando en cuenta la jerarquía convencional de los operadores y de los signos de agrupación, arrastra cada simbolización junto a la proposición que le corresponde (o tócala y después toca la casilla), suponiendo que las proposiciones simples están representadas por las siguientes letras:</p>
+        <p>p= ‘Ana está enferma’<br>
+            q= ‘Ana tiene clase de guitarra’<br>
+            r= ‘Ana está en su casa’<br>
+            s= ‘Lo que dijo Juan es verdad’<br>
+            </p>
+
+ <div class="g-cols">
+<div class="g-main">
+    
+        <div class="question-container">
+            <div class="question" id="q1">
+                <div class="drop-zone" data-correct="s → [p→ (q ↔ r)]"></div><span>1.Si lo que dijo Juan es verdad, entonces, si Ana está enferma, Ana tiene clase de guitarra si y solo si está en su casa.</span>
+                
+            </div>
+            <div class="question" id="q2">
+                <div class="drop-zone" data-correct="(s → p)→ (q ↔ r)"></div><span>2. En caso de que sea cierto que, si lo que dijo Juan es verdad, Ana está enferma, entonces, Ana tiene clase de guitarra si y solo si está en su casa. </span>
+                
+            </div>
+            <div class="question" id="q3">
+                <div class="drop-zone" data-correct="s ↔ p v q →r"></div><span>3. Lo que dijo Juan es verdad si y solo si, en caso de que Ana esté enferma o tenga clase de guitarra (o ambas cosas), entonces está en su casa.</span>
+                
+            </div>
+            <div class="question" id="q4">
+                <div class="drop-zone" data-correct="s ↔p v (q →r)"></div><span>4. Lo que dijo Juan es verdad si y solo si Ana está enferma, o bien, si se da el caso de que, cuando tiene clase de guitarra, está en su casa.</span>
+                
+            </div>
+        
+        </div>
+    </div>
+<div class="g-side">
+
+        <div class="options g-sticky">
+            <p>Simbolizaciones:</p>
+            <div class="option">s → p→ q ↔ r</div>
+            <div class="option">s → [p→ (q ↔ r)]</div>
+            <div class="option">s ↔ p v q →r</div>
+            <div class="option">(s → p)→ (q ↔ r)</div>
+            <div class="option">[s ↔ p v q] →r</div>
+            <div class="option">s ↔p v (q →r)</div>
+            
+        </div>
+    
+ </div>
+</div>
+
+ 
+  
+
+    <button id="g-verificar">Verificar respuestas</button>
+<p id="resultado"></p>
+<script src="Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación.js"></script>
+</div>
+<div class="g-pager">
+  <a href="../../Paginas/12JerarquiaOperacionesSignosAgrupacion/JerarquiaOperacionesSA.html">Volver a la explicación</a>
+  <a href="../Pagina 24/Ejercicios_p24_JerarquíaDeOperadoresYSignosdeAgrupación1.html">Ejercicio siguiente</a>
+</div>
+<footer class="footer">
+      <img src="../../asset/c.png" class="icn">
+    <p class="mb-0 small">El Colegio de México © 2026 / <a href="https://transparencia.colmex.mx/proteccion-de-datos-personales/">Aviso de privacidad</a><br>D.R. INDAUTOR Registro 03-2025-112010215500-01<br>Contacto: guialogica@colmex.mx</p>
+</footer>
+</body>
+</html>

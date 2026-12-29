@@ -1,0 +1,20 @@
+// Respuestas aceptadas por inciso. También valen el orden inverso en ∧, ∨, ≠ y ↔
+// y los paréntesis o corchetes redundantes.
+const respuestas = [
+  ["p∧q"],
+  ["q∧p"],
+  ["¬q≠¬p"],
+  ["p→q"],
+  ["¬q→r", "¬r→q", "r∨q"]
+];
+const ejercicio = Guia.dnd({
+  bank: [document.getElementById('respuestas')],
+  sources: document.querySelectorAll('#respuestas .draggable'),
+  zones: document.querySelectorAll('.dropzone'),
+  multi: true
+});
+Guia.quiz({
+  button: '#g-verificar',
+  items: ejercicio.items((valores, _, i) => respuestas[i].some(r => Guia.sameFormula(valores.join(''), r))),
+  message: '#resultado'
+});

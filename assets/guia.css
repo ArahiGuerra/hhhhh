@@ -1,0 +1,137 @@
+/* Guía Práctica de Lógica · estilos comunes (se cargan al final de cada página). */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+img, svg, video { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+
+/* Menú general */
+.g-menu-toggle { position: fixed; right: 12px; bottom: 12px; z-index: 1050; min-height: 48px; padding: 10px 18px; border: 2px solid #fff; border-radius: 30px; background: #12355b; color: #fff; font: 600 1rem/1 system-ui, sans-serif; box-shadow: 0 3px 12px rgba(0,0,0,.35); cursor: pointer; }
+.g-shade { position: fixed; inset: 0; z-index: 1060; background: rgba(0,0,0,.45); }
+.g-menu { position: fixed; top: 0; right: 0; bottom: 0; z-index: 1070; width: min(340px, 92vw); overflow-y: auto; overscroll-behavior: contain; background: #fff; color: #1b1b1b; padding: 12px 12px 40px; font: 1rem/1.35 system-ui, sans-serif; text-align: left; box-shadow: -4px 0 20px rgba(0,0,0,.25); }
+.g-menu ul { list-style: none; margin: 0; padding: 0; }
+.g-menu ul ul { margin: 0 0 6px 14px; border-left: 3px solid #d5deea; }
+.g-menu li { margin: 0; padding: 0; }
+.g-menu .g-row { display: flex; align-items: stretch; border-bottom: 1px solid #eee; }
+.g-menu a { flex: 1; display: block; padding: 11px 10px; color: #12355b; text-decoration: none; background: none; }
+.g-menu a:hover, .g-menu a:focus-visible { background: #eef3fa; }
+.g-menu a[aria-current] { background: #12355b; color: #fff; font-weight: 700; }
+.g-menu button { border: 0; background: none; color: #12355b; font-size: 1.25rem; min-width: 46px; min-height: 44px; cursor: pointer; margin: 0; padding: 0 8px; }
+.g-menu .g-menu-close { font-size: 1rem; display: block; margin-left: auto; }
+.g-noscroll { overflow: hidden; }
+body.g-has-menu { padding-bottom: 70px; }
+
+/* Botones y mensajes */
+.g-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 6px; }
+.g-actions button, button.g-btn, .g-tray button { width: auto; min-height: 44px; margin: 0; padding: 10px 18px; border: 2px solid #12355b; border-radius: 8px; background: #12355b; color: #fff; font: 600 1rem/1.2 system-ui, sans-serif; cursor: pointer; }
+.g-actions button.g-btn-sec, .g-tray button.g-btn-sec { background: #fff; color: #12355b; }
+.g-actions button.g-btn-link, .g-tray button.g-btn-link { background: transparent; border-color: transparent; color: #12355b; text-decoration: underline; }
+p.g-result, .g-result { min-height: 1.4em; margin: 6px 0 14px; font-weight: 700; text-align: left; background: none; border: 0; padding: 0; }
+.g-result[data-kind="ok"] { color: #17692b !important; }
+.g-result[data-kind="bad"] { color: #a81616 !important; }
+.g-result[data-kind="warn"] { color: #855700 !important; }
+
+/* Correcto / incorrecto / sin responder: color, borde y símbolo */
+.g-ok  { background-color: #def4e1 !important; outline: 2px solid #1e7d34; outline-offset: -1px; }
+.g-bad { background-color: #fde2e2 !important; outline: 2px dashed #b71c1c; outline-offset: -1px; }
+.g-miss { outline: 2px dotted #9a6700; outline-offset: -1px; }
+.g-ok > input, .g-ok > select { border: 2px solid #1e7d34 !important; }
+.g-bad > input, .g-bad > select { border: 2px solid #b71c1c !important; }
+.g-badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 10px; background: #fff; font: 700 .8rem/1.5 system-ui, sans-serif; white-space: nowrap; vertical-align: middle; }
+.g-badge-mini { margin-left: 2px; padding: 0 4px; }
+.g-ok > .g-badge { color: #17692b; }
+.g-bad > .g-badge { color: #a81616; }
+.g-miss > .g-badge { color: #855700; }
+.g-field { display: inline-flex; align-items: center; vertical-align: middle; border-radius: 6px; max-width: 100%; flex-wrap: wrap; }
+
+/* Fichas y casillas */
+.g-chip, div.g-chip { display: inline-flex !important; align-items: center; justify-content: center; position: static; width: auto !important; height: auto !important; min-width: 44px; min-height: 44px; max-width: 100%; margin: 3px !important; padding: 6px 12px !important; border: 2px solid #12355b !important; border-radius: 8px; background: #fff !important; color: #111 !important; font-size: 1.05rem; line-height: 1.3; text-align: center; cursor: grab; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.g-chip * { pointer-events: none; }
+.g-chip.g-selected { background: #ffe58a !important; box-shadow: 0 0 0 3px #e0a800; }
+.g-chip.g-dragging { opacity: .35; }
+.g-ghost, div.g-ghost { position: fixed !important; z-index: 1100; transform: translate(-50%, -120%); pointer-events: none; box-shadow: 0 8px 20px rgba(0,0,0,.3); }
+.g-zone { min-height: 56px; cursor: pointer; }
+div.g-zone { display: flex !important; flex-wrap: wrap; align-items: center; align-content: center; width: auto !important; height: auto !important; min-width: 0 !important; max-width: 100%; padding: 4px; border: 2px dashed #8a96a8; border-radius: 8px; }
+.g-picking .g-zone { background-color: #fff8d6; border-color: #e0a800; }
+.g-zone.g-over { background-color: #dcecff !important; border-color: #0d6efd !important; }
+td.g-zone { min-width: 64px; }
+.g-tray { position: fixed; left: 8px; right: 8px; bottom: 70px; z-index: 1040; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; padding: 10px; background: #fff; border: 2px solid #e0a800; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.2); font: 1rem system-ui, sans-serif; color: #111; }
+
+/* Tablas */
+.g-scroll { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.g-layout { width: 100%; max-width: 100%; border: 0; border-collapse: collapse; table-layout: fixed; }
+table.g-layout > tbody > tr > td { vertical-align: top; border: 0; padding: 8px; text-align: left; }
+
+/* Explicaciones: imágenes y botones de ejercicios */
+.btn-container, .btnn-container, .btnnn-container { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.flechas { display: flex; justify-content: space-between; gap: 16px; }
+.g-pager { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 24px 12px; }
+.g-pager a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 8px; border: 2px solid #12355b; color: #12355b !important; background: #fff; text-decoration: none; font: 600 1rem system-ui, sans-serif; }
+
+/* Pantallas angostas (celulares y tabletas en vertical) */
+@media (max-width: 900px) {
+  html, body { max-width: 100%; }
+  body { margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
+  .main-header { position: static !important; height: auto !important; padding: 10px 12px !important; }
+  .container-header { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: space-between; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  .container-header h1, .container-header .hola { font-size: 1.1rem !important; margin: 0 !important; }
+  .nav-header a { display: inline-block; padding: 8px 4px; margin: 0 !important; }
+  main, body > .container, div.container { width: auto !important; max-width: 100% !important; margin-left: 8px !important; margin-right: 8px !important; padding-left: 10px !important; padding-right: 10px !important; }
+  nav .container, header > .container { margin-left: auto !important; margin-right: auto !important; }
+  body > h1, body > h2, body > h3, body > p, body > section, body > #centro { margin-left: 12px !important; margin-right: 12px !important; width: auto !important; }
+  h1 { font-size: 1.5rem !important; line-height: 1.25 !important; }
+  h2 { font-size: 1.25rem !important; }
+  h3 { font-size: 1.1rem !important; }
+  p, li, label, td, th { font-size: 1rem; line-height: 1.45; }
+  main ol, main ul, .container ol, .container ul { padding-left: 20px; }
+  .columns { display: flex !important; flex-direction: column !important; gap: 12px; }
+  .column, .columns > div { width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+  .sangria, .sangriaz, .sangrias, blockquote { margin-left: 8px !important; margin-right: 8px !important; padding-left: 4px !important; text-indent: 0 !important; }
+  .highlight, .highlightt, .highlighttt { margin-left: 0 !important; margin-right: 0 !important; width: auto !important; padding: 12px !important; }
+  .btn-container a, .btnn-container a, .btnnn-container a { margin: 0 !important; flex: 1 1 140px; text-align: center; }
+  input[type="text"], select, textarea { font-size: 16px !important; min-height: 40px; max-width: 100%; }
+  input[type="text"][maxlength="1"], input[type="text"][maxlength="2"], input[type="text"][size="1"] { width: 3.2em !important; text-align: center; }
+  input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; vertical-align: middle; flex: none; }
+  label { display: inline-block; padding: 7px 0; max-width: 100%; }
+  select { width: 100%; }
+  .g-scroll table { width: auto; min-width: 100%; margin-left: 0 !important; margin-right: 0 !important; }
+  .g-scroll td, .g-scroll th { padding: 6px 4px !important; min-width: 2.2em; }
+  .g-scroll td input[type="text"] { width: 2.6em !important; min-width: 0; padding: 2px !important; margin: 0 !important; }
+  table.g-layout, table.g-layout > tbody, table.g-layout > tbody > tr, table.g-layout > tbody > tr > td { display: block; width: 100% !important; }
+  table.g-layout > tbody > tr > td { padding: 4px 0; }
+  .question, .proposicion { display: flex; flex-direction: column; align-items: stretch; width: auto !important; margin-left: 0 !important; margin-right: 0 !important; }
+  .question > span.operator, #questions-container .question > span { display: inline-flex; }
+  #questions-container .question { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .footer, footer { position: static !important; width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; padding: 12px 8px !important; font-size: .9rem; line-height: 1.6; }
+  footer p { font-size: .85rem !important; line-height: 1.7 !important; }
+}
+/* Bancos de símbolos: quedan a la mano mientras se recorren los reactivos */
+@media (max-width: 900px) {
+  .g-sticky { position: sticky; bottom: 68px; z-index: 900; max-height: 34vh; overflow-y: auto; overscroll-behavior: contain; margin: 8px 0; padding: 6px; background: #eef3fa; border: 2px solid #12355b; border-radius: 12px; display: flex; flex-wrap: wrap; justify-content: center; }
+  .g-picking .g-tray { top: 8px; bottom: auto; }
+}
+#questions-container .operator { min-width: 40px; min-height: 40px; align-items: center; justify-content: center; cursor: pointer; }
+#questions-container span.correct { background: #def4e1 !important; outline: 2px solid #1e7d34; color: #111 !important; }
+#questions-container span.incorrect { background: #fde2e2 !important; outline: 2px dashed #b71c1c; color: #111 !important; }
+
+/* Ejercicios de dos columnas */
+.g-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 360px); gap: 20px; align-items: start; text-align: left; }
+.g-side { position: sticky; top: 10px; max-height: 94vh; overflow-y: auto; }
+.g-bank { width: auto !important; max-width: 100%; height: auto !important; }
+.g-symbols { display: flex; flex-wrap: wrap; justify-content: center; }
+.g-legend p { margin: 4px 0; }
+.question button.g-compact[aria-pressed="true"] { box-shadow: 0 0 0 3px #12355b; }
+.question button.g-ok { color: #111 !important; }
+.question button.g-bad { color: #111 !important; }
+@media (max-width: 900px) {
+  .g-cols { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+  .g-side { display: contents; }
+  .g-legend { order: -1; }
+  .g-sticky { position: sticky !important; bottom: 68px !important; margin: 8px 0 !important; }
+}
+/* Casillas amplias: fáciles de atinar con el dedo o el ratón */
+.question-container .question > div.g-zone { flex: 0 0 230px; margin-right: 10px; }
+.proposicion > div.g-zone { align-self: stretch; }
+@media (max-width: 900px) {
+  .question-container .question > div.g-zone { flex: none; align-self: stretch; margin: 0 0 6px; }
+}
