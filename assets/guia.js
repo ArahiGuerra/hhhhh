@@ -328,9 +328,11 @@
   const MENU = [
     ['Inicio', 'index.html'],
     ['Introducción', P + '01Introduccion/Pag_Introduccion.html'],
-    ['La proposición', P + '011Proposicion/Proposicion.html', [
-      ex('Clasificación I', 'Pagina 4/Ejercicios_p4_fotocopias_Clasificación/Ejercicios_p4_fotocopias_Clasificacion.html'),
-      ex('Clasificación II', 'Pagina 4/Ejercicios_p4_fotocopias_Columnas/Ejercicios_p4_fotocopias_Columnas.html')]],
+    ['La proposición', P + '011Proposicion/Proposicion.html', 
+      // [
+      // ex('Clasificación I', 'Pagina 4/Ejercicios_p4_fotocopias_Clasificación/Ejercicios_p4_fotocopias_Clasificacion.html'),
+      // ex('Clasificación II', 'Pagina 4/Ejercicios_p4_fotocopias_Columnas/Ejercicios_p4_fotocopias_Columnas.html')]
+    ],
     ['Oposición de proposiciones', P + '02OposicionProposiciones/OposicionProposiciones.html', [
       ex('Proposiciones opuestas I', 'Pagina 5/Ejercicios_p5_fotocopias_Columnas/Ejercicios_p5_fotocopias_Columnas.html'),
       ex('Proposiciones opuestas II', 'Pagina 5/Ejercicios_p5_fotocopias_Columnas2/Ejercicios_p5_fotocopias_Columnas2.html'),
